@@ -1,0 +1,9 @@
+.profileCard {
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.profileCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}

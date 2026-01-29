@@ -1,0 +1,27 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  },
+  "about": [
+    {
+      "id": 1,
+      "description": "I am a passionate Angular developer."
+    }
+  ],
+  "contact": [
+    {
+      "id": 1,
+      "email": "amal@example.com",
+      "phone": "9876543210",
+      "location": "Kerala, India"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Portfolio Website",
+      "description": "Angular based portfolio project"
+    }
+  ]
+}

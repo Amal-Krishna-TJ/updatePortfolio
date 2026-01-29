@@ -1,0 +1,28 @@
+<div class="container mt-5" style="max-width:400px;">
+  <div class="card p-4 shadow">
+
+    <h4 class="text-center mb-3">Admin Login</h4>
+
+    <input
+      class="form-control mb-3"
+      placeholder="Username"
+      [(ngModel)]="username">
+
+    <input
+      type="password"
+      class="form-control mb-3"
+      placeholder="Password"
+      [(ngModel)]="password">
+
+    <p class="text-danger mt-2 text-center"
+       *ngIf="errorMessage">
+       {{ errorMessage }}
+    </p>
+
+    <button class="btn btn-dark w-100"
+            (click)="login()">
+      Login
+    </button>
+
+  </div>
+</div>

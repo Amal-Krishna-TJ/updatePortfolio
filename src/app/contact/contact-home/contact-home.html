@@ -1,0 +1,42 @@
+<div class="container mt-5">
+
+  <h3 class="mb-4 text-center">Contact Us</h3>
+
+  <!-- Contact Form -->
+  <div class="card p-4 mb-4 shadow">
+
+    <input 
+      class="form-control mb-3"
+      placeholder="Your Name"
+      [(ngModel)]="name">
+
+    <input 
+      type="email"
+      class="form-control mb-3"
+      placeholder="Your Email"
+      [(ngModel)]="email">
+
+    <textarea 
+      class="form-control mb-3"
+      placeholder="Your Message"
+      [(ngModel)]="message">
+    </textarea>
+
+    <button 
+      class="btn btn-success"
+      (click)="submitContact()">
+      Submit
+    </button>
+
+  </div>
+
+  <!-- Submitted Contacts Display -->
+  <div *ngFor="let contact of contactList" class="card p-3 mb-3 shadow-sm">
+
+    <h6>{{ contact.name }}</h6>
+    <p><strong>Email:</strong> {{ contact.email }}</p>
+    <p>{{ contact.message }}</p>
+
+  </div>
+
+</div>

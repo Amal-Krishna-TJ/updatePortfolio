@@ -1,0 +1,53 @@
+    <div class="container mt-5">
+  <div class="row justify-content-center gap-4">
+
+    <!-- HOME CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'"
+    
+    (click)="selectPage('home')">
+      <img
+        src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Home">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Home</h5>
+      </div>
+    </div>
+
+    <!-- PROFILES CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'" (click)="selectPage('profiles')">
+      <img
+        src="https://images.unsplash.com/photo-1532653495815-10005f43eee9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Profiles">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Profiles</h5>
+      </div>
+    </div>
+
+    <!-- SKILLS CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'" (click)="selectPage('skills')">
+      <img
+        src="https://images.unsplash.com/photo-1508317469940-e3de49ba902e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Skills">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Skills</h5>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div *ngIf="pageSelected" class="mt-5">
+
+  <app-about-home *ngIf="selectedPage === 'home'"></app-about-home>
+
+  <app-profiles *ngIf="selectedPage === 'profiles'"></app-profiles>
+
+  <app-skills *ngIf="selectedPage === 'skills'"></app-skills>
+
+</div>

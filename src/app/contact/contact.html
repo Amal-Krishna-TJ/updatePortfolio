@@ -1,0 +1,53 @@
+    <div class="container mt-5">
+  <div class="row justify-content-center gap-4">
+
+    <!-- HOME CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'"
+    
+    (click)="selectPage('home')">
+      <img
+        src="https://images.unsplash.com/photo-1586769852044-692d6e3703f0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Home">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Home</h5>
+      </div>
+    </div>
+
+    <!-- PROFILES CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'" (click)="selectPage('email')">
+      <img
+        src="https://images.unsplash.com/photo-1643845892686-30c241c3938c?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Email">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Email</h5>
+      </div>
+    </div>
+
+    <!-- SKILLS CARD -->
+    <div class="card customCard text-white" [ngClass]="pageSelected ? 'smallHeight' : 'fullHeight'" (click)="selectPage('location')">
+      <img
+        src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        class="card-img"
+        alt="Location">
+
+      <div class="card-img-overlay d-flex flex-column justify-content-end">
+        <h5 class="card-title">Location</h5>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div *ngIf="pageSelected" class="mt-5">
+
+  <app-contact-home *ngIf="selectedPage === 'home'"></app-contact-home>
+
+  <app-email *ngIf="selectedPage === 'email'"></app-email>
+
+  <app-location *ngIf="selectedPage === 'location'"></app-location>
+
+</div>
